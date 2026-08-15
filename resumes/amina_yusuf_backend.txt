@@ -1,0 +1,25 @@
+Amina Yusuf
+Backend Engineer
+Kochi, India | amina.yusuf@example.test | +91 00000 11001
+
+PROFILE
+Backend engineer with six years of experience building payment and logistics services. Works mainly in Python and treats observability as part of the API design.
+
+EXPERIENCE
+Senior Backend Engineer | Northline Systems | 2023-2026
+- Built Python and FastAPI services that processed a fictional peak of 4,200 events per minute.
+- Moved retry handling into Kafka consumers and reduced duplicate shipment events in the test environment.
+- Added OpenTelemetry traces and service-level alerts for PostgreSQL and Redis dependencies.
+
+Software Engineer | Cedar Labs | 2020-2023
+- Maintained Django APIs, wrote contract tests, and reviewed database migrations.
+- Introduced a queue-based export path that kept large reports away from web workers.
+
+SKILLS
+Python, FastAPI, Django, PostgreSQL, Kafka, Redis, Docker, OpenTelemetry, pytest
+
+EDUCATION
+B.Tech., Computer Science | Example Institute of Technology | 2020
+
+DATA NOTICE
+This is a fictional sample resume. All people, companies, contact details, and metrics are invented.

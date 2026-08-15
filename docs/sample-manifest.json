@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-08-15T09:00:00Z",
+  "notice": "Every person, company, contact detail, and metric is fictional.",
+  "generator": "scripts/generate_sample_resumes.py",
+  "expected_python_match_count": 5,
+  "files": [
+    {
+      "name": "amina_yusuf_backend.txt",
+      "format": "txt",
+      "profile": "Backend Engineer",
+      "python_expected": true,
+      "sha256": "10f2cb312ec86ff53b43af08da1bde7ec562ec41c6c9663daafe24f15e473777"
+    },
+    {
+      "name": "daniel_kim_platform_engineer.pdf",
+      "format": "pdf",
+      "profile": "Platform Engineer",
+      "python_expected": true,
+      "sha256": "7fa7c07448d2b1a8c9192a41974a5097d57650f25d32f2acbf4127a4b838ae47"
+    },
+    {
+      "name": "emma_wilson_frontend.txt",
+      "format": "txt",
+      "profile": "Frontend Engineer",
+      "python_expected": false,
+      "sha256": "ac424d89a8dd8be9a59462c0a5f377b8e0e3509b59bf66784531b51b42a66a6a"
+    },
+    {
+      "name": "lucas_meyer_data_engineer.pdf",
+      "format": "pdf",
+      "profile": "Data Engineer",
+      "python_expected": true,
+      "sha256": "29abab97778b033ac235eeffb878a0b0711ea493aed2cd25ab05fa7f3fbd5cc6"
+    },
+    {
+      "name": "noor_hassan_security_engineer.docx",
+      "format": "docx",
+      "profile": "Security Engineer",
+      "python_expected": true,
+      "sha256": "8f31f36528653b5c3673b90b2b29659704cd24887516ac91577acf63cb66008c"
+    },
+    {
+      "name": "priya_shah_ml_engineer.docx",
+      "format": "docx",
+      "profile": "Machine Learning Engineer",
+      "python_expected": true,
+      "sha256": "db87eeda6e36943ef19acd4d3c2c74670c9a520441f11fb3dd7b0e2b8624fc45"
+    },
+    {
+      "name": "sofia_alvarez_product_analyst.txt",
+      "format": "txt",
+      "profile": "Product Analyst",
+      "python_expected": false,
+      "sha256": "5bc247fcf1837f6d502562f8b58e66e4cc7bdcb0b866a653d6b876f0b9cb2152"
+    }
+  ]
+}

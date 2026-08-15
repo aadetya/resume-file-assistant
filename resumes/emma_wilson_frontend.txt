@@ -1,0 +1,21 @@
+Emma Wilson
+Frontend Engineer
+Edinburgh, UK | emma.wilson@example.test | +44 0000 661100
+
+PROFILE
+Frontend engineer building accessible product interfaces and maintainable design systems. Comfortable tracing a browser issue through API and monitoring layers.
+
+EXPERIENCE
+Frontend Engineer | North Glass Studio | 2021-2026
+- Built React and TypeScript workflows with keyboard and screen-reader acceptance tests.
+- Reduced the fictional median settings-page bundle by 28 percent through route-level splitting.
+- Added Storybook interaction tests and clear ownership for shared components.
+
+SKILLS
+TypeScript, React, Next.js, CSS, Storybook, Playwright, WCAG, web performance
+
+EDUCATION
+B.Sc., Computing | Example University Edinburgh | 2021
+
+DATA NOTICE
+This is a fictional sample resume. All people, companies, contact details, and metrics are invented.

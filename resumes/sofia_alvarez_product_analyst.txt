@@ -1,0 +1,21 @@
+Sofia Alvarez
+Product Analyst
+Madrid, Spain | sofia.alvarez@example.test | +34 000 331100
+
+PROFILE
+Product analyst who turns vague questions into measurable decisions. Experienced in experiment design, behavioral SQL, and explaining trade-offs to product teams.
+
+EXPERIENCE
+Product Analyst | Lantern Mobile | 2021-2026
+- Designed activation experiments with written hypotheses, guardrail metrics, and stopping rules.
+- Built SQL cohorts and Tableau views for onboarding, retention, and subscription health.
+- Found a fictional 11 percent checkout drop concentrated in one device class and verified the fix.
+
+SKILLS
+SQL, Tableau, BigQuery, Amplitude, experiment design, statistics, stakeholder facilitation
+
+EDUCATION
+B.Sc., Economics and Statistics | Example University Madrid | 2021
+
+DATA NOTICE
+This is a fictional sample resume. All people, companies, contact details, and metrics are invented.
