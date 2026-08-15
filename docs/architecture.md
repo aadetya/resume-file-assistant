@@ -92,29 +92,29 @@ The assistant checks the complete batch before dispatch. An over-limit batch doe
 ```mermaid
 sequenceDiagram
     autonumber
-    participant User
-    participant Provider
-    participant Loop
-    participant Registry
-    participant Files
+    participant U as User
+    participant P as Provider
+    participant A as FileAssistant
+    participant R as ToolRegistry
+    participant F as fs_tools.py
 
-    User->>Loop: Find resumes mentioning Python
-    Loop->>Provider: Query and four tool schemas
-    Provider-->>Loop: list_files(resumes, null), call_id=list-1
-    Loop->>Registry: Dispatch list-1
-    Registry->>Files: list_files()
-    Files-->>Registry: Seven metadata records
-    Registry-->>Loop: {ok:true,count:7,files:[...]}
-    Loop->>Provider: function_call_output(list-1)
-    Provider-->>Loop: Seven search_in_file calls
+    U->>A: Find resumes mentioning Python
+    A->>P: Query and four tool schemas
+    P-->>A: list_files(resumes, null), call_id=list-1
+    A->>R: Dispatch list-1
+    R->>F: list_files()
+    F-->>R: Seven metadata records
+    R-->>A: {ok:true,count:7,files:[...]}
+    A->>P: function_call_output(list-1)
+    P-->>A: Seven search_in_file calls
     par Per resume
-        Loop->>Registry: Validate and dispatch
-        Registry->>Files: Extract and search
-        Files-->>Loop: Count, context, and location
+        A->>R: Validate and dispatch
+        R->>F: Extract and search
+        F-->>A: Count, context, and location
     end
-    Loop->>Provider: Seven function_call_output items
-    Provider-->>Loop: Final answer
-    Loop-->>User: Five of seven resumes match
+    A->>P: Seven function_call_output items
+    P-->>A: Final answer
+    A-->>U: Five of seven resumes match
 ```
 
 ## Data passed between components
